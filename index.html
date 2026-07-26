@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="美少女工作台" />
+<meta name="theme-color" content="#f7f5f2" />
+<meta name="description" content="美少女战士的个人成长工作台 - 计划、打卡、学习、收益追踪" />
+<script>const MANIFEST={"name": "\u7f8e\u5c11\u5973\u6218\u58eb \u00b7 \u4e2a\u4eba\u6210\u957f\u5de5\u4f5c\u53f0", "short_name": "\u7f8e\u5c11\u5973\u5de5\u4f5c\u53f0", "description": "\u8ba1\u5212\u3001\u6253\u5361\u3001\u5b66\u4e60\u3001\u6536\u76ca\u8ffd\u8e2a \u2014 \u4e2a\u4eba\u6210\u957f\u52a9\u624b", "start_url": ".", "display": "standalone", "orientation": "portrait", "background_color": "#f7f5f2", "theme_color": "#b8758e", "icons": [{"src": "/sailormoon-icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/sailormoon-icon-512.png", "sizes": "512x512", "type": "image/png"}]};const blob=new Blob([JSON.stringify(MANIFEST)],{type:"application/json"});document.querySelector('link[rel="manifest"]').href=URL.createObjectURL(blob);</script>
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<title>美少女战士 · 个人成长工作台</title>
+<style>
+  :root {
+    --bg: #f7f5f2;
+    --panel: #ffffff;
+    --panel2: #faf8f6;
+    --line: #eae5df;
+    --line2: #f0ebe4;
+    --text: #2c241a;
+    --text2: #5c5347;
+    --muted: #9a8e7e;
+    --brand: #b8758e;
+    --brand2: #d495a8;
+    --brand-light: #fdf2f6;
+    --gold: #c8985a;
+    --gold-light: #fef9f2;
+    --green: #6b9b7a;
+    --green-light: #f0f7f2;
+    --blue: #6b8a9b;
+    --blue-light: #f2f6f9;
+    --red: #c4726b;
+    --red-light: #fdf3f2;
+    --purple: #8b7a9b;
+    --purple-light: #f7f4f9;
+    --radius: 14px;
+    --radius-sm: 10px;
+    --shadow: 0 2px 12px rgba(60,40,30,.06);
+    --shadow-lg: 0 8px 30px rgba(60,40,30,.10);
+    --font: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ===== TOP HEADER ===== */
+  .header {
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    backdrop-filter: blur(8px);
+  }
+  .header-left { display: flex; align-items: center; gap: 12px; }
+  .avatar {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: linear-gradient(135deg, #f9e4d4, #f0d4e0);
+    display: grid; place-items: center; font-size: 20px;
+    box-shadow: 0 2px 8px rgba(180,120,140,.25);
+  }
+  .header-info b { font-size: 16px; }
+  .header-info span { font-size: 12px; color: var(--muted); display: block; }
+  .header-right { display: flex; gap: 10px; align-items: center; }
+  .header-pill {
+    background: var(--panel2); border: 1px solid var(--line); padding: 6px 14px;
+    border-radius: 20px; font-size: 12px; color: var(--text2); display: flex; align-items: center; gap: 6px;
+  }
+  .header-pill .dot { width: 7px; height: 7px; border-radius: 50%; }
+  .dot-on { background: var(--green); }
+  .dot-warn { background: var(--gold); }
+
+  /* ===== LAYOUT ===== */
+  .app { max-width: 1200px; margin: 0 auto; padding: 20px 24px 60px; }
+  .tab-row {
+    display: flex; gap: 6px; margin-bottom: 22px; flex-wrap: wrap;
+    background: var(--panel); border-radius: var(--radius); padding: 6px;
+    border: 1px solid var(--line); box-shadow: var(--shadow);
+  }
+  .tab {
+    padding: 10px 18px; border-radius: 10px; cursor: pointer; font-size: 13px;
+    color: var(--text2); transition: .18s; white-space: nowrap; user-select: none;
+    font-weight: 500; border: 1px solid transparent;
+  }
+  .tab:hover { background: var(--panel2); }
+  .tab.active { background: var(--brand-light); color: var(--brand); font-weight: 600; border-color: rgba(184,117,142,.2); }
+
+  /* ===== PANELS ===== */
+  .panel { display: none; animation: fadeIn .3s ease; }
+  .panel.active { display: block; }
+  @keyframes fadeIn { from { opacity:0; transform: translateY(8px); } to { opacity:1; transform: none; } }
+
+  /* ===== CARDS ===== */
+  .cards { display: grid; gap: 18px; }
+  .cards-2 { grid-template-columns: 1fr 1fr; }
+  .cards-3 { grid-template-columns: repeat(3, 1fr); }
+  .cards-4 { grid-template-columns: repeat(4, 1fr); }
+  .cards-23 { grid-template-columns: 2fr 1fr; }
+  .cards-32 { grid-template-columns: 1fr 2fr; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+  }
+  .card.full { grid-column: 1 / -1; }
+  .card-header {
+    display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;
+  }
+  .card-header h3 { font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .card-header .badge { font-size: 11px; padding: 3px 10px; border-radius: 20px; font-weight: 500; }
+  .badge-brand { background: var(--brand-light); color: var(--brand); }
+  .badge-gold { background: var(--gold-light); color: var(--gold); }
+  .badge-green { background: var(--green-light); color: var(--green); }
+
+  /* ===== STATS ROW ===== */
+  .stat-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 20px; }
+  .stat-card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 16px; text-align: center; box-shadow: var(--shadow);
+  }
+  .stat-card .icon { font-size: 22px; margin-bottom: 6px; }
+  .stat-card .value { font-size: 26px; font-weight: 700; }
+  .stat-card .label { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .stat-card .sub { font-size: 11px; margin-top: 4px; }
+  .sub-up { color: var(--green); }
+  .sub-down { color: var(--red); }
+
+  /* ===== TODAY SCHEDULE ===== */
+  .timeline { position: relative; padding-left: 20px; }
+  .timeline::before { content:''; position: absolute; left: 6px; top: 4px; bottom: 4px; width: 2px; background: var(--line2); border-radius: 1px; }
+  .tl-item { position: relative; padding: 8px 0 8px 18px; border-bottom: 1px dashed var(--line2); }
+  .tl-item:last-child { border-bottom: none; }
+  .tl-item::before { content:''; position: absolute; left: -17px; top: 14px; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--brand); background: #fff; }
+  .tl-item.done::before { background: var(--green); border-color: var(--green); }
+  .tl-item .time { font-size: 11px; color: var(--muted); }
+  .tl-item .desc { font-size: 14px; font-weight: 500; }
+  .tl-item .note { font-size: 12px; color: var(--text2); }
+
+  /* ===== HABIT TRACKER ===== */
+  .habit-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .habit {
+    flex: 1; min-width: 80px; background: var(--panel2); border-radius: var(--radius-sm);
+    padding: 14px 10px; text-align: center; cursor: pointer; transition: .15s;
+    border: 1.5px solid transparent; user-select: none;
+  }
+  .habit:hover { border-color: var(--line); }
+  .habit.done { background: var(--green-light); border-color: var(--green); }
+  .habit .hicon { font-size: 24px; }
+  .habit .hname { font-size: 12px; margin-top: 4px; color: var(--text2); font-weight: 500; }
+  .habit .hcheck { font-size: 11px; color: var(--green); margin-top: 2px; font-weight: 600; }
+  .habit .hcheck.no { color: var(--muted); }
+
+  /* ===== PROGRESS BAR ===== */
+  .prog-item { margin-bottom: 14px; }
+  .prog-item:last-child { margin-bottom: 0; }
+  .prog-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
+  .prog-head .pct { font-weight: 600; }
+  .prog-bar { height: 8px; background: var(--line2); border-radius: 4px; overflow: hidden; }
+  .prog-fill { height: 100%; border-radius: 4px; transition: width .5s ease; }
+  .fill-brand { background: linear-gradient(90deg, var(--brand2), var(--brand)); }
+  .fill-gold { background: linear-gradient(90deg, #d4b878, var(--gold)); }
+  .fill-green { background: linear-gradient(90deg, #8bb89b, var(--green)); }
+  .fill-blue { background: linear-gradient(90deg, #8ba8b8, var(--blue)); }
+  .fill-purple { background: linear-gradient(90deg, #a898b8, var(--purple)); }
+
+  /* ===== INCOME CHART ===== */
+  .chart-area { width: 100%; height: 200px; position: relative; }
+  .bar-chart { display: flex; align-items: flex-end; gap: 8px; height: 160px; padding-top: 20px; }
+  .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .bar { width: 100%; max-width: 50px; border-radius: 6px 6px 0 0; transition: height .5s ease; position: relative; }
+  .bar-label { font-size: 11px; color: var(--muted); }
+  .bar-val { font-size: 10px; font-weight: 600; color: var(--text2); }
+
+  /* ===== TASK / GOAL LIST ===== */
+  .goal-card {
+    background: var(--panel2); border-radius: var(--radius-sm); padding: 14px 16px;
+    margin-bottom: 10px; border-left: 3px solid var(--brand); transition: .15s;
+  }
+  .goal-card.gold { border-left-color: var(--gold); }
+  .goal-card.green { border-left-color: var(--green); }
+  .goal-card .gtitle { font-size: 14px; font-weight: 600; }
+  .goal-card .gmeta { font-size: 11px; color: var(--muted); margin-top: 3px; }
+
+  /* ===== JOURNAL ===== */
+  .journal-entry { background: var(--panel2); border-radius: var(--radius-sm); padding: 16px; margin-bottom: 12px; }
+  .journal-entry .jdate { font-size: 11px; color: var(--muted); }
+  .journal-entry .jmood { font-size: 18px; float: right; }
+  .journal-entry .jtext { font-size: 13px; margin-top: 6px; color: var(--text2); line-height: 1.7; }
+  .journal-input { width: 100%; background: var(--panel2); border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 12px; font-family: var(--font); font-size: 13px; resize: vertical; min-height: 70px;
+    color: var(--text); outline: none; margin-top: 10px; }
+  .journal-input:focus { border-color: var(--brand); }
+
+  /* ===== MOTTO ===== */
+  .motto {
+    background: linear-gradient(135deg, var(--brand-light), var(--gold-light));
+    border-radius: var(--radius); padding: 18px 22px; text-align: center;
+    border: 1px solid rgba(184,117,142,.15); margin-bottom: 20px;
+  }
+  .motto .quote { font-size: 16px; font-weight: 600; color: var(--brand); }
+  .motto .author { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+  /* ===== INTEREST PANEL ===== */
+  .interest-card {
+    display: flex; align-items: center; gap: 14px; padding: 14px;
+    background: var(--panel2); border-radius: var(--radius-sm); margin-bottom: 10px;
+  }
+  .interest-card .iicon { font-size: 28px; width: 44px; text-align: center; }
+  .interest-card .ibody { flex: 1; }
+  .interest-card .iname { font-size: 14px; font-weight: 600; }
+  .interest-card .istatus { font-size: 12px; color: var(--muted); }
+
+  /* ===== BTN ===== */
+  .btn {
+    padding: 8px 16px; border-radius: 8px; border: 1px solid var(--line); cursor: pointer;
+    font-size: 13px; font-family: var(--font); background: #fff; color: var(--text);
+    transition: .15s; font-weight: 500;
+  }
+  .btn:hover { border-color: var(--brand); background: var(--brand-light); }
+  .btn-sm { padding: 5px 12px; font-size: 11px; border-radius: 6px; }
+  .btn-brand { background: var(--brand); color: #fff; border: none; }
+  .btn-brand:hover { background: #a8687e; }
+
+  .add-row { display: flex; gap: 8px; margin-top: 12px; }
+  .add-row input { flex: 1; background: var(--panel2); border: 1px solid var(--line); border-radius: 8px;
+    padding: 10px 14px; font-size: 13px; font-family: var(--font); outline: none; color: var(--text); }
+  .add-row input:focus { border-color: var(--brand); }
+
+  .toast {
+    position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(20px);
+    background: var(--text); color: #fff; padding: 10px 22px; border-radius: 20px;
+    font-size: 13px; opacity: 0; transition: .25s; pointer-events: none; z-index: 100;
+    box-shadow: 0 6px 20px rgba(0,0,0,.2);
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* ===== STAGE CARDS ===== */
+  .stage-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .stage {
+    background: var(--panel2); border-radius: var(--radius-sm); padding: 14px;
+    border: 1px solid var(--line2); transition: .15s; cursor: pointer; position: relative;
+  }
+  .stage:hover { border-color: var(--brand); }
+  .stage.done { opacity: .7; }
+  .stage.current { border-color: var(--brand); background: var(--brand-light); }
+  .stage .snum { font-size: 11px; color: var(--muted); }
+  .stage .stitle { font-size: 14px; font-weight: 600; margin: 4px 0 6px; }
+  .stage .sdesc { font-size: 12px; color: var(--text2); line-height: 1.6; margin-bottom: 10px; }
+  .stage .slink {
+    display: inline-block; font-size: 12px; color: var(--brand); text-decoration: none;
+    padding: 5px 10px; border-radius: 6px; background: #fff; border: 1px solid rgba(184,117,142,.25);
+    transition: .15s; margin-right: 6px; margin-bottom: 4px;
+  }
+  .stage .slink:hover { background: var(--brand); color: #fff; }
+  .stage .scheck {
+    position: absolute; top: 12px; right: 12px; width: 24px; height: 24px;
+    border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center;
+    font-size: 13px; background: #fff; cursor: pointer; transition: .15s;
+  }
+  .stage .scheck.checked { background: var(--green); border-color: var(--green); color: #fff; }
+  .stage .scheck.current-check { border-color: var(--brand); animation: pulse 1.5s infinite; }
+  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(184,117,142,.4); } 50% { box-shadow: 0 0 0 8px rgba(184,117,142,0); } }
+
+  /* link cards for sport */
+  .link-cards { display: flex; gap: 8px; flex-wrap: wrap; }
+  .lcard {
+    flex: 1; min-width: 130px; background: var(--panel2); border-radius: var(--radius-sm);
+    padding: 12px; text-align: center; cursor: pointer; transition: .15s;
+    border: 1px solid var(--line2); text-decoration: none; color: var(--text);
+  }
+  .lcard:hover { border-color: var(--green); transform: translateY(-2px); box-shadow: var(--shadow); }
+  .lcard .licon { font-size: 26px; }
+  .lcard .lname { font-size: 13px; font-weight: 600; margin-top: 4px; }
+  .lcard .ldur { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+  /* ===== JOURNAL ENTRY ===== */
+  .log-entry {
+    background: var(--panel2); border-radius: var(--radius-sm); padding: 16px;
+    margin-bottom: 10px; border-left: 3px solid var(--brand); cursor: pointer;
+    transition: .15s;
+  }
+  .log-entry:hover { border-left-color: var(--gold); }
+  .log-entry .log-head { display: flex; justify-content: space-between; align-items: center; }
+  .log-entry .log-date { font-size: 12px; color: var(--muted); }
+  .log-entry .log-cat { font-size: 11px; padding: 2px 10px; border-radius: 12px; font-weight: 500; }
+  .log-entry .log-title { font-size: 15px; font-weight: 600; margin: 6px 0 4px; }
+  .log-entry .log-meta { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .log-entry .log-body { font-size: 13px; color: var(--text2); line-height: 1.8; display: none; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line2); }
+  .log-entry.expanded .log-body { display: block; }
+  .log-entry .log-actions { margin-top: 8px; display: flex; gap: 6px; }
+
+  .cat-en { background: var(--brand-light); color: var(--brand); }
+  .cat-guitar { background: var(--gold-light); color: var(--gold); }
+  .cat-ai { background: var(--green-light); color: var(--green); }
+  .cat-project { background: var(--purple-light); color: var(--purple); }
+  .cat-sport { background: var(--blue-light); color: var(--blue); }
+  .cat-work { background: #fff3e0; color: #e67e22; }
+  .cat-life { background: #fce4ec; color: #c4726b; }
+  .cat-other { background: var(--panel2); color: var(--muted); }
+
+  .stat-mini { display: flex; justify-content: space-between; font-size: 13px; padding: 8px 0; border-bottom: 1px dashed var(--line2); }
+  .stat-mini:last-child { border-bottom: none; }
+  .stat-mini .sm-val { font-weight: 600; }
+
+  @media (max-width: 860px) {
+    .stat-row { grid-template-columns: repeat(3, 1fr); }
+    .cards-2, .cards-3, .cards-4, .cards-23, .cards-32 { grid-template-columns: 1fr; }
+    .tab-row { overflow-x: auto; flex-wrap: nowrap; }
+    .tab { flex-shrink: 0; }
+  }
+  @media (max-width: 500px) {
+    .stat-row { grid-template-columns: repeat(2, 1fr); }
+    .header { padding: 10px 14px; }
+    .app { padding: 12px 10px 60px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-left">
+    <div class="avatar">🌙</div>
+    <div class="header-info">
+      <b>美少女战士</b>
+      <span>INTJ · 处女座 · 女性私密健康 · 徐州</span>
+    </div>
+  </div>
+  <div class="header-right">
+    <button class="btn btn-sm" id="backupBtn" title="备份数据">💾</button>
+    <label class="btn btn-sm" title="恢复备份" style="cursor:pointer;">📥<input type="file" id="restoreFile" accept=".json" style="display:none;"></label>
+    <div class="header-pill"><span class="dot dot-on"></span> 今日专注：私密项目引流</div>
+    <div class="header-pill"><span class="dot dot-warn"></span> 语音厅工资待发放</div>
+  </div>
+</div>
+
+<!-- APP -->
+<div class="app">
+
+  <!-- 每日箴言 -->
+  <div class="motto" id="mottoBox">
+    <div class="quote">"焦虑的反面是具体。把模糊的担忧拆成今天能做的三件事。"</div>
+    <div class="author">—— 给转型期的你</div>
+  </div>
+
+  <!-- TAB -->
+  <div class="tab-row" id="tabRow">
+    <div class="tab active" data-panel="today">📋 今日面板</div>
+    <div class="tab" data-panel="plan">🎯 月/年计划</div>
+    <div class="tab" data-panel="income">💰 收益增幅</div>
+    <div class="tab" data-panel="habits">✅ 习惯打卡</div>
+    <div class="tab" data-panel="interests">🎸 兴趣爱好</div>
+    <div class="tab" data-panel="journal">📓 日常记录</div>
+    <div class="tab" data-panel="dash">📊 个人仪表盘</div>
+  </div>
+
+  <!-- ======================== TODAY PANEL ======================== -->
+  <div class="panel active" id="panel-today">
+    <div class="stat-row">
+      <div class="stat-card"><div class="icon">📅</div><div class="value" id="statDate"></div><div class="label">今天</div></div>
+      <div class="stat-card"><div class="icon">🎯</div><div class="value" id="statTasks">0</div><div class="label">今日待办</div></div>
+      <div class="stat-card"><div class="icon">💧</div><div class="value" id="statHabits">0/5</div><div class="label">习惯打卡</div></div>
+      <div class="stat-card"><div class="icon">📈</div><div class="value" id="statFocus">私密项目</div><div class="label">当前重心</div></div>
+      <div class="stat-card"><div class="icon">🗓️</div><div class="value" id="statDayCount">1</div><div class="label">转型第 N 天</div></div>
+    </div>
+    <div class="cards cards-23">
+      <!-- 今日时间轴 -->
+      <div class="card">
+        <div class="card-header"><h3>⏰ 今日时间轴</h3><span class="badge badge-brand">按你的节奏</span></div>
+        <div class="timeline" id="timeline"></div>
+        <div class="add-row">
+          <input id="tlInput" placeholder="添加一项日程…" />
+          <button class="btn btn-brand btn-sm" id="tlAdd">+ 添加</button>
+        </div>
+      </div>
+      <!-- 今日待办 -->
+      <div class="card">
+        <div class="card-header"><h3>✅ 今日必做</h3><button class="btn btn-sm" id="clearDone">清除已完成</button></div>
+        <div id="todayTodos"></div>
+        <div class="add-row">
+          <input id="todoInput" placeholder="今天要做什么？" />
+          <button class="btn btn-brand btn-sm" id="todoAdd">+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== PLAN PANEL ======================== -->
+  <div class="panel" id="panel-plan">
+    <div class="cards cards-2">
+      <!-- 月度计划 -->
+      <div class="card">
+        <div class="card-header"><h3>📆 本月计划 <span id="monthLabel"></span></h3><span class="badge badge-brand">拆解目标</span></div>
+        <div id="monthGoals"></div>
+      </div>
+      <!-- 年度计划 -->
+      <div class="card">
+        <div class="card-header"><h3>🎯 2026 年度目标</h3><span class="badge badge-gold">1 年转型</span></div>
+        <div class="prog-item"><div class="prog-head"><span>成功转行私密板块</span><span class="pct" style="color:var(--brand)">15%</span></div><div class="prog-bar"><div class="prog-fill fill-brand" style="width:15%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>月收入稳定 5W</span><span class="pct" style="color:var(--gold)">20%</span></div><div class="prog-bar"><div class="prog-fill fill-gold" style="width:20%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>合作店 5+ 家</span><span class="pct" style="color:var(--green)">0%</span></div><div class="prog-bar"><div class="prog-fill fill-green" style="width:2%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>日常英文可交流</span><span class="pct" style="color:var(--blue)">10%</span></div><div class="prog-bar"><div class="prog-fill fill-blue" style="width:10%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>学会弹吉他</span><span class="pct" style="color:var(--purple)">5%</span></div><div class="prog-bar"><div class="prog-fill fill-purple" style="width:5%"></div></div></div>
+      </div>
+    </div>
+    <!-- 引流计划 -->
+    <div class="card" style="margin-top:18px;">
+      <div class="card-header"><h3>📱 私密项目引流作战图</h3><span class="badge badge-brand">核心任务</span></div>
+      <div class="cards cards-3" style="margin-top:8px;">
+        <div class="goal-card"><div class="gtitle">📕 小红书</div><div class="gmeta">目标：每周 3 篇专业科普笔记 · 当前：0</div><div class="prog-bar" style="margin-top:8px;"><div class="prog-fill fill-brand" style="width:5%"></div></div></div>
+        <div class="goal-card gold"><div class="gtitle">🎵 抖音</div><div class="gmeta">目标：每周 2 条知识短视频 · 当前：0</div><div class="prog-bar" style="margin-top:8px;"><div class="prog-fill fill-gold" style="width:5%"></div></div></div>
+        <div class="goal-card green"><div class="gtitle">⚡ 快手</div><div class="gmeta">目标：每周 2 条同步内容 · 当前：0</div><div class="prog-bar" style="margin-top:8px;"><div class="prog-fill fill-green" style="width:5%"></div></div></div>
+      </div>
+      <div style="margin-top:14px; font-size:12px; color:var(--muted); line-height:1.8;">
+        <b style="color:var(--text)">本周行动清单：</b><br/>
+        ① 确定 3 个内容选题（产后修复科普 / 客户案例 / 手法演示）<br/>
+        ② 拍摄第一条自我介绍视频<br/>
+        ③ 研究 5 个对标账号，记录她们的爆款公式<br/>
+        ④ 写 2 篇小红书文案草稿
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== INCOME PANEL ======================== -->
+  <div class="panel" id="panel-income">
+    <div class="stat-row" style="grid-template-columns: repeat(6,1fr);">
+      <div class="stat-card"><div class="icon">💰</div><div class="value" id="incTotal">¥10,000</div><div class="label">本月总收入</div><div class="sub" id="incTotalMom"></div></div>
+      <div class="stat-card"><div class="icon">💸</div><div class="value" id="incExpense">¥0</div><div class="label">本月总支出</div><div class="sub" id="incExpMom"></div></div>
+      <div class="stat-card"><div class="icon">🏦</div><div class="value" id="incNet">¥10,000</div><div class="label">净结余</div><div class="sub" id="incNetMom"></div></div>
+      <div class="stat-card"><div class="icon">🎙️</div><div class="value" id="incYyt">¥10,000</div><div class="label">语音厅</div></div>
+      <div class="stat-card"><div class="icon">🌸</div><div class="value" id="incPrivate">¥0</div><div class="label">私密项目</div></div>
+      <div class="stat-card"><div class="icon">🎯</div><div class="value" id="incTarget">¥50,000</div><div class="label">月度收入目标</div></div>
+    </div>
+    <!-- 环比 + 趋势图 -->
+    <div class="cards cards-2">
+      <div class="card">
+        <div class="card-header"><h3>📊 月度收支趋势 & 环比增长</h3></div>
+        <div class="bar-chart" id="incomeChart" style="height:200px;"></div>
+        <div style="margin-top:6px; font-size:11px; color:var(--muted); text-align:center;">
+          🔵 收入 &nbsp; 🔴 支出 &nbsp; 🟢 净结余 &nbsp; | &nbsp; 柱顶数字 = 环比%
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><h3>🎯 收入结构优化目标</h3></div>
+        <div class="prog-item"><div class="prog-head"><span>语音厅占比（目标 &lt;20%）</span><span class="pct" id="yytPct" style="color:var(--red)">100%</span></div><div class="prog-bar"><div class="prog-fill" id="yytBar" style="width:100%; background:var(--red)"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>私密项目占比（目标 &gt;80%）</span><span class="pct" id="priPct" style="color:var(--green)">0%</span></div><div class="prog-bar"><div class="prog-fill fill-green" id="priBar" style="width:0%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>月收入达成率</span><span class="pct" id="incRate">20%</span></div><div class="prog-bar"><div class="prog-fill fill-gold" id="incRateBar" style="width:20%"></div></div></div>
+        <div style="margin-top:14px; padding:12px; background:var(--gold-light); border-radius:8px; font-size:12px; color:var(--text2); line-height:1.8;">
+          <b style="color:var(--gold)">💡 客观陈述：</b><br/>
+          当前收入 100% 依赖语音厅。私密项目一旦产生第一笔收入，心态就会完全不同。<br/>
+          建议：本月先完成「第一个付费客户」，哪怕金额很小。
+        </div>
+      </div>
+    </div>
+    <!-- 收支记录表 + 录入 -->
+    <div class="card" style="margin-top:18px;">
+      <div class="card-header"><h3>📝 本月收支明细</h3><button class="btn btn-sm" id="clearRecords">清空本月</button></div>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; font-size:13px;" id="recordTable">
+          <thead>
+            <tr style="border-bottom:2px solid var(--line); color:var(--muted); font-size:12px; text-align:left;">
+              <th style="padding:8px;">日期</th><th style="padding:8px;">类型</th><th style="padding:8px;">分类</th><th style="padding:8px;">金额</th><th style="padding:8px;">备注</th><th style="padding:8px;"></th>
+            </tr>
+          </thead>
+          <tbody id="recordBody"></tbody>
+        </table>
+      </div>
+      <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap; align-items:flex-end;">
+        <select id="recType" style="padding:8px 10px; border-radius:8px; border:1px solid var(--line); font-size:13px; background:#fff;">
+          <option value="income">收入</option><option value="expense">支出</option>
+        </select>
+        <select id="recCat" style="padding:8px 10px; border-radius:8px; border:1px solid var(--line); font-size:13px; background:#fff;">
+          <option value="语音厅">语音厅</option><option value="私密项目">私密项目</option><option value="其他收入">其他收入</option>
+        </select>
+        <input id="recAmount" type="number" placeholder="金额" style="width:100px; padding:8px 10px; border-radius:8px; border:1px solid var(--line); font-size:13px; background:#fff;" />
+        <input id="recNote" placeholder="备注（如：XX客户服务费）" style="flex:1; min-width:140px; padding:8px 10px; border-radius:8px; border:1px solid var(--line); font-size:13px; background:#fff;" />
+        <button class="btn btn-brand btn-sm" id="recAdd">+ 记录</button>
+      </div>
+      <!-- 支出分类统计 -->
+      <div id="expenseBreakdown" style="margin-top:14px; display:flex; gap:12px; flex-wrap:wrap;"></div>
+    </div>
+  </div>
+
+  <!-- ======================== HABITS PANEL ======================== -->
+  <div class="panel" id="panel-habits">
+    <div class="card">
+      <div class="card-header"><h3>✅ 每日习惯打卡</h3><span class="badge badge-green" id="habitStreak">连续 0 天</span></div>
+      <div class="habit-row" id="habitRow"></div>
+    </div>
+    <div class="card" style="margin-top:18px;">
+      <div class="card-header"><h3>🏃 运动 & 减重（目标 -20 斤）</h3><span class="badge badge-green" id="sportStreak">本周 0 次</span></div>
+      <div class="prog-item"><div class="prog-head"><span>减重进度</span><span class="pct" id="weightPct">2%</span></div><div class="prog-bar"><div class="prog-fill fill-green" id="weightBar" style="width:2%"></div></div></div>
+      <div style="margin-top:14px;">
+        <div style="font-size:13px; font-weight:600; margin-bottom:8px;">💡 点开就能练，不用搜：</div>
+        <div class="link-cards" id="sportLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== INTERESTS PANEL ======================== -->
+  <div class="panel" id="panel-interests">
+    <!-- 英语 -->
+    <div class="card" style="margin-bottom:18px;">
+      <div class="card-header"><h3>🇬🇧 英语学习 · 出国旅游对话</h3><span class="badge badge-brand" id="engBadge">第 0 阶段</span></div>
+      <div class="prog-item"><div class="prog-head"><span>总进度</span><span class="pct" id="engPct">0%</span></div><div class="prog-bar"><div class="prog-fill fill-brand" id="engBar" style="width:2%"></div></div></div>
+      <div style="margin-top:14px;" id="engStages"></div>
+    </div>
+    <!-- 吉他 -->
+    <div class="card" style="margin-bottom:18px;">
+      <div class="card-header"><h3>🎸 吉他 · 从零到弹唱</h3><span class="badge badge-gold" id="guitarBadge">第 0 阶段</span></div>
+      <div class="prog-item"><div class="prog-head"><span>总进度</span><span class="pct" id="guitarPct">0%</span></div><div class="prog-bar"><div class="prog-fill fill-gold" id="guitarBar" style="width:2%"></div></div></div>
+      <div style="margin-top:14px;" id="guitarStages"></div>
+    </div>
+    <!-- AI -->
+    <div class="card" style="margin-bottom:18px;">
+      <div class="card-header"><h3>🤖 AI 学习 · 用 AI 为私密项目提效</h3><span class="badge badge-green" id="aiBadge">第 0 阶段</span></div>
+      <div class="prog-item"><div class="prog-head"><span>总进度</span><span class="pct" id="aiPct">0%</span></div><div class="prog-bar"><div class="prog-fill fill-green" id="aiBar" style="width:2%"></div></div></div>
+      <div style="margin-top:14px;" id="aiStages"></div>
+    </div>
+  </div>
+
+  <!-- ======================== JOURNAL PANEL ======================== -->
+  <div class="panel" id="panel-journal">
+    <div class="cards cards-2">
+      <!-- 左侧：写记录 -->
+      <div class="card">
+        <div class="card-header"><h3>✍️ 今天收获了什么？</h3><span class="badge badge-brand">学习日志</span></div>
+        <div style="margin-bottom:10px;">
+          <span style="font-size:12px; color:var(--muted);">学习分类：</span>
+          <select id="logCat" style="padding:7px 10px; border-radius:7px; border:1px solid var(--line); font-size:13px; background:#fff; margin-right:6px;">
+            <option value="英语">🇬🇧 英语</option><option value="吉他">🎸 吉他</option><option value="AI">🤖 AI</option>
+            <option value="私密项目">🌸 私密项目</option><option value="运动健康">🏃 运动健康</option>
+            <option value="工作">💼 工作</option><option value="生活感悟">💭 生活感悟</option><option value="其他">📌 其他</option>
+          </select>
+        </div>
+        <input id="logTitle" placeholder="标题（如：学会了 C 和弦按法）" style="width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--line); font-size:13px; font-family:var(--font); background:#fff; color:var(--text); outline:none; margin-bottom:8px;" />
+        <textarea class="journal-input" id="journalInput" placeholder="详细记录：今天收获了什么、有什么感悟、哪里做得好、哪里需要改进…" style="min-height:100px;"></textarea>
+        <div style="margin-top:10px; display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <span style="font-size:12px; color:var(--muted);">心情：</span>
+          <select id="moodSelect" style="padding:6px 10px; border-radius:6px; border:1px solid var(--line); font-size:13px; background:#fff;">
+            <option value="😊">😊 开心</option><option value="😌">😌 平和</option><option value="😤">😤 焦虑</option>
+            <option value="💪">💪 有动力</option><option value="😴">😴 疲惫</option>
+          </select>
+          <span style="font-size:12px; color:var(--muted);">用时：</span>
+          <input id="logDuration" type="number" placeholder="分钟" min="1" style="width:70px; padding:6px 8px; border-radius:6px; border:1px solid var(--line); font-size:13px; background:#fff; text-align:center;" />
+          <button class="btn btn-brand btn-sm" id="journalSave">💾 保存记录</button>
+        </div>
+      </div>
+      <!-- 右侧：学习统计 -->
+      <div class="card">
+        <div class="card-header"><h3>📊 学习统计</h3></div>
+        <div id="logStats"></div>
+      </div>
+    </div>
+    <!-- 回顾区域 -->
+    <div class="card" style="margin-top:18px;">
+      <div class="card-header">
+        <h3>📖 学习日志回顾</h3>
+        <div style="display:flex; gap:6px; align-items:center;">
+          <select id="logFilterCat" style="padding:5px 8px; border-radius:6px; border:1px solid var(--line); font-size:12px; background:#fff;">
+            <option value="全部">全部类别</option>
+            <option value="英语">🇬🇧 英语</option><option value="吉他">🎸 吉他</option><option value="AI">🤖 AI</option>
+            <option value="私密项目">🌸 私密项目</option><option value="运动健康">🏃 运动健康</option>
+            <option value="工作">💼 工作</option><option value="生活感悟">💭 生活感悟</option>
+          </select>
+          <button class="btn btn-sm" id="logExpandAll">展开全部</button>
+        </div>
+      </div>
+      <div id="journalList"></div>
+    </div>
+  </div>
+
+  <!-- ======================== DASHBOARD PANEL ======================== -->
+  <div class="panel" id="panel-dash">
+    <div class="stat-row">
+      <div class="stat-card"><div class="icon">⭐</div><div class="value">INTJ</div><div class="label">性格类型</div></div>
+      <div class="stat-card"><div class="icon">♍</div><div class="value">处女座</div><div class="label">星座</div></div>
+      <div class="stat-card"><div class="icon">🎯</div><div class="value" id="dashFocus">私密项目</div><div class="label">当前重心</div></div>
+      <div class="stat-card"><div class="icon">📅</div><div class="value" id="dashDays">1</div><div class="label">转型天数</div></div>
+      <div class="stat-card"><div class="icon">🔥</div><div class="value" id="dashStreak">0</div><div class="label">习惯连续天数</div></div>
+    </div>
+    <div class="cards cards-2">
+      <div class="card">
+        <div class="card-header"><h3>📊 综合进度总览</h3></div>
+        <div class="prog-item"><div class="prog-head"><span>职业转型</span><span class="pct">15%</span></div><div class="prog-bar"><div class="prog-fill fill-brand" style="width:15%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>收入增长</span><span class="pct">20%</span></div><div class="prog-bar"><div class="prog-fill fill-gold" style="width:20%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>健康减重</span><span class="pct">2%</span></div><div class="prog-bar"><div class="prog-fill fill-green" style="width:2%"></div></div></div>
+        <div class="prog-item"><div class="prog-head"><span>兴趣成长</span><span class="pct">10%</span></div><div class="prog-bar"><div class="prog-fill fill-purple" style="width:10%"></div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-header"><h3>🧭 关于你</h3></div>
+        <div style="font-size:13px; color:var(--text2); line-height:2;">
+          <b>INTJ + 处女座</b> 的组合意味着：你有极强的内在秩序感，善于长远规划，对细节敏感，做事追求完美。你现在的焦虑不是能力问题，而是「旧收入结构不稳定 + 新事业还没产生正反馈」的过渡期阵痛。<br/><br/>
+          <b style="color:var(--brand);">你的优势：</b>自律、学习能力强、有运营经验（抖音语音厅积累的流量感觉可以直接迁移到私密项目引流）。<br/><br/>
+          <b style="color:var(--gold);">关键动作：</b>先完成第一个内容作品和第一个付费客户。只要闭环跑通一次，后面就是复制。
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ===== DATA STORE (IndexedDB primary + localStorage fallback) =====
+const DB_NAME = 'sailormoon_db';
+const DB_VERSION = 1;
+let db = null;
+
+function openDB() {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open(DB_NAME, DB_VERSION);
+    req.onupgradeneeded = (e) => {
+      const d = e.target.result;
+      if (!d.objectStoreNames.contains('state')) d.createObjectStore('state');
+    };
+    req.onsuccess = (e) => { db = e.target.result; resolve(db); };
+    req.onerror = () => reject(req.error);
+  });
+}
+
+function dbSave(d) {
+  return new Promise((resolve) => {
+    if (!db) { resolve(false); return; }
+    try {
+      const tx = db.transaction('state', 'readwrite');
+      tx.objectStore('state').put(d, 'data');
+      tx.oncomplete = () => resolve(true);
+      tx.onerror = () => resolve(false);
+    } catch(e) { resolve(false); }
+  });
+}
+
+function dbLoad() {
+  return new Promise((resolve) => {
+    if (!db) { resolve(null); return; }
+    try {
+      const tx = db.transaction('state', 'readonly');
+      const req = tx.objectStore('state').get('data');
+      req.onsuccess = () => resolve(req.result || null);
+      req.onerror = () => resolve(null);
+    } catch(e) { resolve(null); }
+  });
+}
+
+const STORE_KEY = 'sailormoon_workbench';
+const DEFAULT_DATA = {
+  tasks: [
+    { id: 1, title: '确定 3 个小红书内容选题', done: false, cat: '私密项目' },
+    { id: 2, title: '联系 2 家美容院谈合作意向', done: false, cat: '私密项目' },
+    { id: 3, title: '拍第一条自我介绍短视频', done: false, cat: '内容' },
+    { id: 4, title: '学 15 分钟英语（多邻国）', done: false, cat: '兴趣' },
+    { id: 5, title: '运动 30 分钟', done: false, cat: '健康' },
+  ],
+  timeline: [
+    { time: '07:30', desc: '起床 + 喝水 + 拉伸', done: true },
+    { time: '08:00', desc: '早餐 + 听英语播客', done: true },
+    { time: '09:00', desc: '处理语音厅事务（30min 内）', done: false },
+    { time: '10:00', desc: '私密项目：拍视频 / 写文案', done: false },
+    { time: '12:00', desc: '午餐 + 休息', done: false },
+    { time: '14:00', desc: '学习：产后修复专业知识', done: false },
+    { time: '16:00', desc: '小红书发布 + 互动', done: false },
+    { time: '18:00', desc: '运动 / 吉他练习', done: false },
+    { time: '20:00', desc: '复盘今日 + 规划明天', done: false },
+    { time: '22:30', desc: '放下手机，准备入睡', done: false },
+  ],
+  habits: { water: false, exercise: false, english: false, sleep: false, nomobile: false },
+  habitStreak: 0,
+  lastHabitDate: '',
+  journal: [],
+  startDate: '2026-01-15',
+  monthlyFinances: {},
+  records: [],
+  learning: { english: [], guitar: [], ai: [] },
+};
+
+let data = null;
+let savePending = false;
+
+async function load() {
+  // 1. try IndexedDB first
+  const fromDB = await dbLoad();
+  if (fromDB) {
+    console.log('📦 从 IndexedDB 加载数据');
+    return fromDB;
+  }
+  // 2. fallback to localStorage
+  const raw = localStorage.getItem(STORE_KEY);
+  if (raw) {
+    try {
+      const parsed = JSON.parse(raw);
+      console.log('📦 从 localStorage 恢复数据');
+      return parsed;
+    } catch(e) {}
+  }
+  // 3. default
+  console.log('📦 使用初始数据');
+  return JSON.parse(JSON.stringify(DEFAULT_DATA));
+}
+
+async function save(d) {
+  // Always write to localStorage as fallback
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(d)); } catch(e) {}
+  // Primary: IndexedDB (debounced to avoid too many writes)
+  if (savePending) return;
+  savePending = true;
+  setTimeout(async () => {
+    await dbSave(d);
+    savePending = false;
+  }, 300);
+}
+
+// 导出备份
+function exportBackup() {
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  const now = new Date();
+  a.download = `sailormoon-backup-${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  toast('✅ 备份已下载');
+}
+
+// 导入恢复
+function importBackup(file) {
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try {
+      const imported = JSON.parse(e.target.result);
+      if (imported.tasks && imported.timeline && imported.habits) {
+        data = imported;
+        save(data);
+        location.reload();
+        toast('✅ 数据已恢复，页面即将刷新');
+      } else {
+        toast('❌ 备份文件格式不正确');
+      }
+    } catch(err) { toast('❌ 无法解析备份文件'); }
+  };
+  reader.readAsText(file);
+}
+
+// ===== UTILS =====
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('show'), 1800);
+}
+
+// ===== INIT APP (async) =====
+async function initApp() {
+  await openDB();
+  data = await load();
+  if (!(await dbLoad())) await dbSave(data);
+
+  const lastBackup = localStorage.getItem('sailormoon_last_backup');
+  const now = Date.now();
+  if (!lastBackup || (now - parseInt(lastBackup)) > 7 * 86400000) {
+    setTimeout(() => {
+      if (confirm('💡 已经 7 天没有备份了，要导出数据备份吗？')) exportBackup();
+      localStorage.setItem('sailormoon_last_backup', String(now));
+    }, 2000);
+  }
+
+  renderTimeline();
+  renderTodos();
+  renderHabits();
+  renderSportLinks();
+  renderAllLearning();
+  renderIncomeChart();
+  renderRecords();
+  renderJournal('全部');
+  renderLogStats();
+  renderMonthGoals();
+  updateStats();
+  rotateMotto();
+  setInterval(rotateMotto, 30000);
+
+  // Backup buttons
+  $('#backupBtn').onclick = exportBackup;
+  $('#restoreFile').onchange = (e) => { if (e.target.files[0]) importBackup(e.target.files[0]); };
+
+  console.log('🌙 美少女战士 · 个人成长工作台 已就绪（IndexedDB 模式）');
+  console.log('💾 存储: IndexedDB 主存储 + localStorage 备份');
+  console.log('📥 右上角 💾=导出备份 📥=恢复备份');
+}
+
+// ===== TAB SWITCHING =====
+$$('#tabRow .tab').forEach(tab => {
+  tab.onclick = () => {
+    $$('#tabRow .tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    $$('.panel').forEach(p => p.classList.remove('active'));
+    $('#panel-' + tab.dataset.panel).classList.add('active');
+  };
+});
+
+// ===== STATS UPDATE =====
+function updateStats() {
+  const now = new Date();
+  const start = new Date(data.startDate);
+  const days = Math.max(1, Math.floor((now - start) / 86400000) + 1);
+  $('#statDayCount').textContent = days;
+  $('#dashDays').textContent = days;
+  const d = now;
+  $('#statDate').textContent = `${d.getMonth()+1}/${d.getDate()}`;
+  const wk = ['日','一','二','三','四','五','六'][d.getDay()];
+  $('#statDate').textContent = `${d.getMonth()+1}月${d.getDate()}日 周${wk}`;
+  $('#monthLabel').textContent = `${d.getFullYear()}年${d.getMonth()+1}月`;
+  $('#statTasks').textContent = data.tasks.filter(t => !t.done).length;
+  const habitDone = Object.values(data.habits).filter(Boolean).length;
+  $('#statHabits').textContent = `${habitDone}/5`;
+  $('#dashStreak').textContent = data.habitStreak;
+}
+
+// ===== TODAY TIMELINE =====
+function renderTimeline() {
+  const el = $('#timeline'); el.innerHTML = '';
+  data.timeline.forEach((t, i) => {
+    const div = document.createElement('div');
+    div.className = 'tl-item' + (t.done ? ' done' : '');
+    div.innerHTML = `<div class="time">${t.time}</div><div class="desc">${t.desc}</div>`;
+    div.onclick = () => {
+      t.done = !t.done;
+      renderTimeline();
+      save(data);
+    };
+    el.appendChild(div);
+  });
+}
+$('#tlAdd').onclick = () => {
+  const v = $('#tlInput').value.trim(); if (!v) return;
+  data.timeline.push({ time: '自定义', desc: v, done: false });
+  $('#tlInput').value = '';
+  renderTimeline(); save(data); toast('已添加日程');
+};
+$('#tlInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('#tlAdd').click(); });
+
+// ===== TODAY TODOS =====
+function renderTodos() {
+  const el = $('#todayTodos'); el.innerHTML = '';
+  data.tasks.forEach(t => {
+    const div = document.createElement('div');
+    div.style.cssText = 'display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line2);';
+    div.innerHTML = `
+      <div style="width:20px;height:20px;border-radius:6px;border:1.5px solid ${t.done?'var(--green)':'var(--line)'};cursor:pointer;display:grid;place-items:center;font-size:12px;background:${t.done?'var(--green-light)':'transparent'};flex:none;">${t.done?'✓':''}</div>
+      <span style="flex:1;font-size:14px;${t.done?'text-decoration:line-through;color:var(--muted)':''}">${t.title}</span>
+      <span style="font-size:11px;color:var(--muted);">${t.cat}</span>`;
+    div.querySelector('div').onclick = () => { t.done = !t.done; renderTodos(); updateStats(); save(data); };
+    el.appendChild(div);
+  });
+  if (!data.tasks.length) el.innerHTML = '<div style="color:var(--muted);font-size:13px;text-align:center;padding:20px;">🎉 暂无任务，添加一个吧</div>';
+}
+$('#todoAdd').onclick = () => {
+  const v = $('#todoInput').value.trim(); if (!v) return;
+  data.tasks.unshift({ id: Date.now(), title: v, done: false, cat: '待分类' });
+  $('#todoInput').value = '';
+  renderTodos(); updateStats(); save(data); toast('已添加任务');
+};
+$('#todoInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('#todoAdd').click(); });
+$('#clearDone').onclick = () => { data.tasks = data.tasks.filter(t => !t.done); renderTodos(); updateStats(); save(data); toast('已清除'); };
+
+// ===== HABITS =====
+const habitDefs = [
+  { key: 'water', icon: '💧', name: '喝水 2L' },
+  { key: 'exercise', icon: '🏃', name: '运动 30min' },
+  { key: 'english', icon: '📖', name: '学英语' },
+  { key: 'sleep', icon: '😴', name: '23:00前睡' },
+  { key: 'nomobile', icon: '📵', name: '睡前不刷手机' },
+];
+function renderHabits() {
+  const el = $('#habitRow'); el.innerHTML = '';
+  const today = new Date().toDateString();
+  if (data.lastHabitDate !== today) {
+    // new day reset
+    if (data.lastHabitDate && Object.values(data.habits).every(Boolean)) {
+      // yesterday all done
+    } else if (data.lastHabitDate) {
+      // streak broken
+      const yesterday = new Date(Date.now() - 86400000).toDateString();
+      if (data.lastHabitDate === yesterday && !Object.values(data.habits).every(Boolean)) {
+        data.habitStreak = 0;
+      }
+    }
+    data.habits = { water: false, exercise: false, english: false, sleep: false, nomobile: false };
+    data.lastHabitDate = today;
+    save(data);
+  }
+  habitDefs.forEach(h => {
+    const div = document.createElement('div');
+    div.className = 'habit' + (data.habits[h.key] ? ' done' : '');
+    div.innerHTML = `<div class="hicon">${h.icon}</div><div class="hname">${h.name}</div><div class="hcheck ${data.habits[h.key]?'':'no'}">${data.habits[h.key]?'✓ 已完成':'点击打卡'}</div>`;
+    div.onclick = () => {
+      data.habits[h.key] = !data.habits[h.key];
+      const allDone = Object.values(data.habits).every(Boolean);
+      if (allDone && !data._streakUpdatedToday) {
+        data.habitStreak++;
+        data._streakUpdatedToday = true;
+        toast('🔥 今日全勤！连续 ' + data.habitStreak + ' 天');
+      }
+      renderHabits();
+      updateStats();
+      save(data);
+    };
+    el.appendChild(div);
+  });
+  $('#habitStreak').textContent = '连续 ' + data.habitStreak + ' 天';
+  if (data.lastHabitDate !== today) data._streakUpdatedToday = false;
+}
+
+// ===== SPORT LINKS =====
+function renderSportLinks() {
+  const el = $('#sportLinks'); el.innerHTML = '';
+  const links = [
+    { icon:'🧘', name:'全身拉伸放松', dur:'15分钟', url:'https://www.bilibili.com/video/BV1Ji4y1r7uy/', desc:'适合久坐，每天一次' },
+    { icon:'🦵', name:'盆底肌修复训练', dur:'10分钟', url:'https://www.bilibili.com/video/BV1rV411q7RW/', desc:'产后修复核心动作' },
+    { icon:'💃', name:'帕梅拉全身燃脂', dur:'20分钟', url:'https://www.bilibili.com/video/BV1w54y1G7XB/', desc:'减脂暴汗，每周3次' },
+    { icon:'🏋️', name:'臀部塑形训练', dur:'15分钟', url:'https://www.bilibili.com/video/BV1gK4y1x7vL/', desc:'改善体态，适合女性' },
+  ];
+  links.forEach(l => {
+    const a = document.createElement('a');
+    a.className = 'lcard';
+    a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
+    a.innerHTML = `<div class="licon">${l.icon}</div><div class="lname">${l.name}</div><div class="ldur">${l.dur} · ${l.desc}</div>`;
+    el.appendChild(a);
+  });
+}
+
+// ===== LEARNING STAGES =====
+const LEARNING_DATA = {
+  english: {
+    title: '英语', icon: '🇬🇧', color: 'brand',
+    badgeId: 'engBadge', pctId: 'engPct', barId: 'engBar', stagesId: 'engStages',
+    stages: [
+      { name:'音标 & 发音基础', desc:'掌握 48 个音标，能正确读单词', links:[
+        {label:'B站：英语音标全教程',url:'https://www.bilibili.com/video/BV1iV411z7Nj/'},
+        {label:'多邻国 App',url:'https://www.duolingo.com/'},
+      ]},
+      { name:'日常问候 & 自我介绍', desc:'能说 10 句基本对话，介绍自己', links:[
+        {label:'每日英语听力：日常对话',url:'https://dict.eudic.net/ting/'},
+        {label:'B站：零基础口语入门',url:'https://www.bilibili.com/video/BV1Qb411n7yM/'},
+      ]},
+      { name:'问路 & 购物场景', desc:'出国旅游基本生存英语', links:[
+        {label:'B站：旅游英语口语',url:'https://www.bilibili.com/video/BV1sW411H7NZ/'},
+        {label:'每日英语听力：旅游专题',url:'https://dict.eudic.net/ting/'},
+      ]},
+      { name:'餐厅点餐 & 酒店入住', desc:'能独立完成点餐和酒店沟通', links:[
+        {label:'B站：餐厅英语场景',url:'https://www.bilibili.com/video/BV1JW411p7Cq/'},
+        {label:'YouTube：English for Travel',url:'https://www.youtube.com/results?search_query=english+for+travel+restaurant'},
+      ]},
+      { name:'自由对话 15 分钟', desc:'能和外国人进行 15 分钟以上日常对话', links:[
+        {label:'HelloTalk 语言交换',url:'https://www.hellotalk.com/'},
+        {label:'iTalki 找外教练口语',url:'https://www.italki.com/'},
+      ]},
+    ]
+  },
+  guitar: {
+    title: '吉他', icon: '🎸', color: 'gold',
+    badgeId: 'guitarBadge', pctId: 'guitarPct', barId: 'guitarBar', stagesId: 'guitarStages',
+    stages: [
+      { name:'认识吉他 & 调音', desc:'了解吉他构造，学会用调音器调准每根弦', links:[
+        {label:'B站：吉他零基础第1课',url:'https://www.bilibili.com/video/BV1Fs411v7cR/'},
+        {label:'GuitarTuna 调音器',url:'https://www.guitartuna.com/'},
+      ]},
+      { name:'右手拨弦基本功', desc:'掌握 5323 1323 等基础指法', links:[
+        {label:'B站：右手拨弦教学',url:'https://www.bilibili.com/video/BV1Ux411Y7VE/'},
+        {label:'B站：爬格子练习',url:'https://www.bilibili.com/video/BV1Zx411Y7VE/'},
+      ]},
+      { name:'C 大调基础和弦', desc:'C、Am、G、Em 四个和弦按法', links:[
+        {label:'B站：新手必学4个和弦',url:'https://www.bilibili.com/video/BV1rx411Y7jE/'},
+        {label:'和弦转换练习',url:'https://www.bilibili.com/video/BV1ox411Y7jE/'},
+      ]},
+      { name:'第一首弹唱', desc:'用 C-Am-G-Em 完成一首简单歌曲', links:[
+        {label:'B站：《小星星》吉他教学',url:'https://www.bilibili.com/video/BV1LW411H7zT/'},
+        {label:'B站：《晴天》简单版',url:'https://www.bilibili.com/video/BV1sW411H7Hd/'},
+      ]},
+      { name:'能弹唱 3 首完整曲目', desc:'熟练切换和弦，有节奏感地弹唱', links:[
+        {label:'B站：吉他弹唱进阶',url:'https://www.bilibili.com/video/BV1vW411H7uX/'},
+        {label:'Ultimate Guitar 找谱',url:'https://www.ultimate-guitar.com/'},
+      ]},
+    ]
+  },
+  ai: {
+    title: 'AI 学习', icon: '🤖', color: 'green',
+    badgeId: 'aiBadge', pctId: 'aiPct', barId: 'aiBar', stagesId: 'aiStages',
+    stages: [
+      { name:'认识 AI 工具', desc:'了解 ChatGPT、DeepSeek 等能做什么', links:[
+        {label:'ChatGPT 官网',url:'https://chat.openai.com/'},
+        {label:'DeepSeek 官网',url:'https://chat.deepseek.com/'},
+        {label:'B站：AI工具入门科普',url:'https://www.bilibili.com/video/BV1uN4y1H7xr/'},
+      ]},
+      { name:'用 AI 写文案', desc:'学会写 prompt，让 AI 帮你写小红书/抖音文案', links:[
+        {label:'B站：AI写小红书教程',url:'https://www.bilibili.com/video/BV1zN4y1H7xr/'},
+        {label:'用 WorkBuddy 练习',url:'#'},
+      ]},
+      { name:'用 AI 做图片/海报', desc:'用 AI 生成私密项目宣传素材', links:[
+        {label:'Canva AI 设计',url:'https://www.canva.com/'},
+        {label:'即梦 AI 绘图',url:'https://jimeng.jianying.com/'},
+      ]},
+      { name:'用 AI 做短视频', desc:'AI 生成脚本 + 自动剪辑', links:[
+        {label:'剪映 AI 功能',url:'https://www.capcut.cn/'},
+        {label:'B站：AI短视频制作',url:'https://www.bilibili.com/video/BV1gN4y1H7xr/'},
+      ]},
+      { name:'AI 搭建个人工作流', desc:'用 AI 自动化处理日常重复工作', links:[
+        {label:'扣子 Coze 搭建 Bot',url:'https://www.coze.com/'},
+        {label:'B站：AI自动化工作流',url:'https://www.bilibili.com/video/BV1eN4y1H7xr/'},
+      ]},
+    ]
+  }
+};
+
+function renderLearningStages(key) {
+  const cfg = LEARNING_DATA[key];
+  const el = $('#' + cfg.stagesId);
+  if (!el) return;
+  el.innerHTML = '';
+  const stages = cfg.stages;
+  while (data.learning[key].length < stages.length) data.learning[key].push(false);
+  const completed = data.learning[key].filter(Boolean).length;
+  const pct = Math.round(completed / stages.length * 100);
+  $('#' + cfg.pctId).textContent = pct + '%';
+  $('#' + cfg.barId).style.width = Math.max(2, pct) + '%';
+  $('#' + cfg.badgeId).textContent = completed >= stages.length ? '全部完成 🎉' : `第 ${completed} / ${stages.length} 阶段`;
+
+  const grid = document.createElement('div'); grid.className = 'stage-grid';
+  stages.forEach((s, i) => {
+    const isDone = data.learning[key][i];
+    const isCurrent = !isDone && (i === 0 || data.learning[key][i-1]);
+    const div = document.createElement('div');
+    div.className = 'stage' + (isDone ? ' done' : '') + (isCurrent ? ' current' : '');
+    div.innerHTML = `
+      <div class="snum">阶段 ${i+1}</div>
+      <div class="stitle">${cfg.icon} ${s.name}</div>
+      <div class="sdesc">${s.desc}</div>
+      ${s.links.map(l => `<a class="slink" href="${l.url}" target="_blank" rel="noopener" onclick="event.stopPropagation();">🔗 ${l.label}</a>`).join('')}
+      <div class="scheck ${isDone?'checked':''} ${isCurrent?'current-check':''}" data-key="${key}" data-idx="${i}">${isDone?'✓':''}</div>`;
+    div.querySelector('.scheck').onclick = (e) => {
+      e.stopPropagation();
+      if (!isCurrent && !isDone) { toast('请先完成前面的阶段 ⬅️'); return; }
+      data.learning[key][i] = !data.learning[key][i];
+      save(data);
+      renderAllLearning();
+      toast(data.learning[key][i] ? '✅ 阶段完成！继续加油' : '已取消标记');
+    };
+    grid.appendChild(div);
+  });
+  el.appendChild(grid);
+}
+
+function renderAllLearning() {
+  Object.keys(LEARNING_DATA).forEach(k => renderLearningStages(k));
+}
+
+// ===== INCOME CHART + 环比 =====
+function getMonthKey(d) { return `${d.getFullYear()}-${d.getMonth()+1}`; }
+function getMonthData(key) {
+  if (!data.monthlyFinances[key]) {
+    data.monthlyFinances[key] = {
+      income: { '语音厅': 0, '私密项目': 0, '其他收入': 0 },
+      expense: { '房租': 0, '饮食': 0, '交通': 0, '学习': 0, '其他支出': 0 }
+    };
+  }
+  return data.monthlyFinances[key];
+}
+function sumIncome(m) {
+  return Object.values(m.income || {}).reduce((a,b) => a + (b||0), 0);
+}
+function sumExpense(m) {
+  return Object.values(m.expense || {}).reduce((a,b) => a + (b||0), 0);
+}
+
+function renderIncomeChart() {
+  const el = $('#incomeChart'); el.innerHTML = '';
+  const now = new Date();
+  const months = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+  const maxVal = 50000;
+  // 汇总本月 records 到 monthlyFinances
+  syncRecordsToMonth();
+
+  for (let i = 0; i < 12; i++) {
+    const key = `${now.getFullYear()}-${i+1}`;
+    const m = data.monthlyFinances[key] || { income:{}, expense:{} };
+    const inc = sumIncome(m);
+    const exp = sumExpense(m);
+    const net = inc - exp;
+    const isFuture = i > now.getMonth();
+
+    // 计算环比（vs 上月）
+    let momLabel = '';
+    if (i > 0 && !isFuture) {
+      const prevKey = `${now.getFullYear()}-${i}`;
+      const prevM = data.monthlyFinances[prevKey] || { income:{}, expense:{} };
+      const prevInc = sumIncome(prevM);
+      if (prevInc > 0) {
+        const mom = ((inc - prevInc) / prevInc * 100);
+        momLabel = (mom >= 0 ? '↑' : '↓') + Math.abs(mom).toFixed(0) + '%';
+      } else if (inc > 0) {
+        momLabel = 'NEW';
+      }
+    }
+
+    const maxH = 160;
+    const hInc = maxVal > 0 ? Math.max(3, (inc / maxVal) * maxH) : 3;
+    const hExp = maxVal > 0 ? Math.max(3, (exp / maxVal) * maxH) : 3;
+    const hNet = maxVal > 0 ? Math.max(3, (Math.max(0, net) / maxVal) * maxH) : 3;
+
+    const div = document.createElement('div'); div.className = 'bar-col';
+    const isCurrent = i === now.getMonth();
+    const incLabel = inc > 0 ? ('¥'+(inc/10000).toFixed(inc>=10000?1:2)+'w') : '-';
+    const expLabel = exp > 0 ? ('¥'+(exp/10000).toFixed(exp>=10000?1:2)+'w') : '-';
+    const netLabel = net !== 0 ? ('¥'+(net/10000).toFixed(Math.abs(net)>=10000?1:2)+'w') : '-';
+
+    div.innerHTML = `
+      <div style="display:flex; gap:3px; align-items:flex-end; height:${maxH}px; position:relative;">
+        <div title="收入 ${incLabel}" style="width:14px; height:${hInc}px; border-radius:4px 4px 0 0; background:${isCurrent?'var(--brand)':'var(--blue)'}; opacity:${isFuture?'.3':'1'};"></div>
+        <div title="支出 ${expLabel}" style="width:14px; height:${hExp}px; border-radius:4px 4px 0 0; background:${isCurrent?'var(--red)':'#d49595'}; opacity:${isFuture?'.3':'1'};"></div>
+        <div title="净结余 ${netLabel}" style="width:14px; height:${hNet}px; border-radius:4px 4px 0 0; background:${isCurrent?'var(--green)':'#8bb89b'}; opacity:${isFuture?'.3':'1'};"></div>
+      </div>
+      <div class="bar-val" style="font-size:9px; color:${momLabel.includes('↑')?'var(--green)':momLabel.includes('↓')?'var(--red)':'var(--muted)'}; font-weight:600;">${momLabel||'·'}</div>
+      <div class="bar-val" style="font-size:10px;">${netLabel}</div>
+      <div class="bar-label">${months[i]}</div>`;
+    el.appendChild(div);
+  }
+
+  // 更新顶部统计卡片
+  const thisKey = getMonthKey(now);
+  const thisM = getMonthData(thisKey);
+  const thisInc = sumIncome(thisM);
+  const thisExp = sumExpense(thisM);
+  const thisNet = thisInc - thisExp;
+  $('#incTotal').textContent = '¥' + thisInc.toLocaleString();
+  $('#incExpense').textContent = '¥' + thisExp.toLocaleString();
+  $('#incNet').textContent = '¥' + thisNet.toLocaleString();
+  $('#incYyt').textContent = '¥' + ((thisM.income||{})['语音厅']||0).toLocaleString();
+  $('#incPrivate').textContent = '¥' + ((thisM.income||{})['私密项目']||0).toLocaleString();
+  $('#incTarget').textContent = '¥50,000';
+
+  // 环比
+  const prevKey = `${now.getFullYear()}-${now.getMonth()}`;
+  const prevM = data.monthlyFinances[prevKey];
+  const prevInc = prevM ? sumIncome(prevM) : 0;
+  const prevExp = prevM ? sumExpense(prevM) : 0;
+  const prevNet = prevM ? (prevInc - prevExp) : 0;
+  function momHtml(cur, prev) {
+    if (!prevM || prev === 0) return cur > 0 ? '<span style="color:var(--green)">NEW</span>' : '';
+    const r = ((cur - prev) / prev * 100);
+    const arrow = r >= 0 ? '↑' : '↓';
+    const clr = r >= 0 ? 'var(--green)' : 'var(--red)';
+    return `<span style="color:${clr}">环比 ${arrow}${Math.abs(r).toFixed(1)}%</span>`;
+  }
+  $('#incTotalMom').innerHTML = momHtml(thisInc, prevInc);
+  $('#incExpMom').innerHTML = thisExp > 0 ? momHtml(thisExp, prevExp) : '';
+  $('#incNetMom').innerHTML = thisNet !== prevNet ? momHtml(thisNet, prevNet) : '';
+
+  // 结构占比
+  const yyt = (thisM.income||{})['语音厅']||0;
+  const pri = (thisM.income||{})['私密项目']||0;
+  const total = thisInc || 1;
+  const yytPct = Math.round(yyt / total * 100);
+  const priPct = Math.round(pri / total * 100);
+  $('#yytPct').textContent = yytPct + '%';
+  $('#yytBar').style.width = yytPct + '%';
+  $('#priPct').textContent = priPct + '%';
+  $('#priBar').style.width = priPct + '%';
+  const rate = Math.round(thisInc / 50000 * 100);
+  $('#incRate').textContent = rate + '%';
+  $('#incRateBar').style.width = Math.min(100, rate) + '%';
+
+  // 支出分类
+  renderExpenseBreakdown(thisM);
+}
+
+function renderExpenseBreakdown(m) {
+  const el = $('#expenseBreakdown'); el.innerHTML = '';
+  const cats = m.expense || {};
+  const total = Object.values(cats).reduce((a,b) => a + (b||0), 0);
+  if (total === 0) { el.innerHTML = '<span style="font-size:12px;color:var(--muted);">暂无支出记录</span>'; return; }
+  const labels = { '房租': '🏠', '饮食': '🍜', '交通': '🚗', '学习': '📚', '其他支出': '📦' };
+  Object.entries(cats).forEach(([k,v]) => {
+    if (!v) return;
+    const pct = Math.round(v / total * 100);
+    const chip = document.createElement('span');
+    chip.style.cssText = `font-size:12px;background:var(--red-light);color:var(--red);padding:4px 10px;border-radius:14px;`;
+    chip.textContent = `${labels[k]||''} ${k}: ¥${v.toLocaleString()} (${pct}%)`;
+    el.appendChild(chip);
+  });
+}
+
+// ===== 收支记录 =====
+function syncRecordsToMonth() {
+  const now = new Date();
+  // 重新计算本月数据
+  const thisKey = getMonthKey(now);
+  const fresh = { income: { '语音厅': 0, '私密项目': 0, '其他收入': 0 }, expense: { '房租': 0, '饮食': 0, '交通': 0, '学习': 0, '其他支出': 0 } };
+  data.records.forEach(r => {
+    const rKey = getMonthKey(new Date(r.date));
+    if (rKey === thisKey) {
+      if (r.type === 'income') {
+        fresh.income[r.cat] = (fresh.income[r.cat] || 0) + r.amount;
+      } else {
+        fresh.expense[r.cat] = (fresh.expense[r.cat] || 0) + r.amount;
+      }
+    }
+  });
+  data.monthlyFinances[thisKey] = fresh;
+}
+
+function renderRecords() {
+  const el = $('#recordBody'); el.innerHTML = '';
+  const now = new Date();
+  const thisKey = getMonthKey(now);
+  const thisMonthRecords = data.records.filter(r => getMonthKey(new Date(r.date)) === thisKey);
+  if (!thisMonthRecords.length) {
+    el.innerHTML = '<tr><td colspan="6" style="padding:16px;text-align:center;color:var(--muted);font-size:13px;">本月暂无收支记录，添加一条吧</td></tr>';
+    return;
+  }
+  thisMonthRecords.sort((a,b) => b.date.localeCompare(a.date)).forEach((r,i) => {
+    const tr = document.createElement('tr');
+    tr.style.borderBottom = '1px dashed var(--line2)';
+    const isInc = r.type === 'income';
+    tr.innerHTML = `
+      <td style="padding:8px;font-size:12px;color:var(--muted);">${r.date.slice(5)}</td>
+      <td style="padding:8px;"><span style="font-size:11px;padding:2px 8px;border-radius:10px;background:${isInc?'var(--green-light)':'var(--red-light)'};color:${isInc?'var(--green)':'var(--red)'};">${isInc?'收入':'支出'}</span></td>
+      <td style="padding:8px;">${r.cat}</td>
+      <td style="padding:8px;font-weight:600;color:${isInc?'var(--green)':'var(--red)'};">${isInc?'+':'-'}¥${r.amount.toLocaleString()}</td>
+      <td style="padding:8px;font-size:12px;color:var(--text2);">${r.note||''}</td>
+      <td style="padding:8px;"><span style="cursor:pointer;color:var(--muted);font-size:16px;" data-ridx="${i}" class="delRec">×</span></td>`;
+    el.appendChild(tr);
+  });
+  // 删除按钮
+  $$('.delRec', el).forEach(btn => {
+    btn.onclick = () => {
+      const ridx = parseInt(btn.dataset.ridx);
+      // find in full records
+      const targetDate = thisMonthRecords[ridx].date;
+      const targetAmount = thisMonthRecords[ridx].amount;
+      const targetCat = thisMonthRecords[ridx].cat;
+      const fullIdx = data.records.findIndex(r => r.date === targetDate && r.amount === targetAmount && r.cat === targetCat);
+      if (fullIdx >= 0) data.records.splice(fullIdx, 1);
+      save(data);
+      renderRecords();
+      renderIncomeChart();
+      toast('已删除');
+    };
+  });
+  // 本月合计
+  const incSum = thisMonthRecords.filter(r => r.type === 'income').reduce((a,b) => a + b.amount, 0);
+  const expSum = thisMonthRecords.filter(r => r.type === 'expense').reduce((a,b) => a + b.amount, 0);
+  const sumRow = document.createElement('tr');
+  sumRow.style.cssText = 'font-weight:700;border-top:2px solid var(--line);';
+  sumRow.innerHTML = `<td style="padding:8px;" colspan="3">本月合计</td>
+    <td style="padding:8px;color:var(--green);">+¥${incSum.toLocaleString()}</td>
+    <td style="padding:8px;color:var(--red);">-¥${expSum.toLocaleString()}</td>
+    <td style="padding:8px;font-weight:700;">净: ¥${(incSum-expSum).toLocaleString()}</td>`;
+  el.appendChild(sumRow);
+}
+
+$('#recAdd').onclick = () => {
+  const type = $('#recType').value;
+  const cat = $('#recCat').value;
+  const amount = parseFloat($('#recAmount').value);
+  const note = $('#recNote').value.trim();
+  if (!amount || amount <= 0) { toast('请输入有效金额'); return; }
+  const now = new Date();
+  data.records.push({
+    date: `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`,
+    type, cat, amount, note
+  });
+  $('#recAmount').value = ''; $('#recNote').value = '';
+  save(data);
+  syncRecordsToMonth();
+  renderRecords();
+  renderIncomeChart();
+  toast((type==='income'?'收入':'支出') + ' ¥' + amount.toLocaleString() + ' 已记录');
+};
+
+// 切换类型时联动分类选项
+$('#recType').onchange = function() {
+  const cats = this.value === 'income'
+    ? ['语音厅', '私密项目', '其他收入']
+    : ['房租', '饮食', '交通', '学习', '其他支出'];
+  $('#recCat').innerHTML = cats.map(c => `<option value="${c}">${c}</option>`).join('');
+};
+// 初始化分类
+(function initRecCat() { $('#recType').onchange(); })();
+
+$('#clearRecords').onclick = () => {
+  const now = new Date();
+  const thisKey = getMonthKey(now);
+  data.records = data.records.filter(r => getMonthKey(new Date(r.date)) !== thisKey);
+  save(data);
+  syncRecordsToMonth();
+  renderRecords();
+  renderIncomeChart();
+  toast('本月记录已清空');
+};
+
+// ===== JOURNAL (学习日志) =====
+const CAT_STYLES = {
+  '英语': 'cat-en', '吉他': 'cat-guitar', 'AI': 'cat-ai',
+  '私密项目': 'cat-project', '运动健康': 'cat-sport',
+  '工作': 'cat-work', '生活感悟': 'cat-life', '其他': 'cat-other'
+};
+const CAT_ICONS = {
+  '英语': '🇬🇧', '吉他': '🎸', 'AI': '🤖', '私密项目': '🌸',
+  '运动健康': '🏃', '工作': '💼', '生活感悟': '💭', '其他': '📌'
+};
+
+function renderJournal(filterCat) {
+  const el = $('#journalList'); el.innerHTML = '';
+  let entries = data.journal.slice().reverse();
+  if (filterCat && filterCat !== '全部') {
+    entries = entries.filter(j => j.cat === filterCat);
+  }
+  if (!entries.length) {
+    el.innerHTML = '<div style="text-align:center;padding:24px;color:var(--muted);font-size:13px;">📝 还没有学习记录，开始写第一条吧</div>';
+    return;
+  }
+  entries.forEach((j, idx) => {
+    const div = document.createElement('div'); div.className = 'log-entry';
+    const catCls = CAT_STYLES[j.cat] || 'cat-other';
+    const catIcon = CAT_ICONS[j.cat] || '📌';
+    div.innerHTML = `
+      <div class="log-head">
+        <span class="log-date">📅 ${j.date}</span>
+        <span class="log-cat ${catCls}">${catIcon} ${j.cat || '其他'}</span>
+      </div>
+      <div class="log-title">${j.title || '无标题'}</div>
+      <div class="log-meta">${j.mood || ''} ${j.duration ? '· ⏱ '+j.duration+'分钟' : ''}</div>
+      <div class="log-body">${j.text.replace(/\n/g, '<br/>')}</div>
+      <div class="log-actions">
+        <button class="btn btn-sm log-del" data-idx="${idx}">🗑 删除</button>
+      </div>`;
+    div.onclick = (e) => {
+      if (e.target.classList.contains('log-del') || e.target.classList.contains('btn')) return;
+      div.classList.toggle('expanded');
+    };
+    div.querySelector('.log-del').onclick = (e) => {
+      e.stopPropagation();
+      const realIdx = data.journal.findIndex(x => x.date === j.date && x.text === j.text && x.title === j.title);
+      if (realIdx >= 0) data.journal.splice(realIdx, 1);
+      save(data); renderJournal($('#logFilterCat').value); renderLogStats();
+      toast('已删除');
+    };
+    el.appendChild(div);
+  });
+}
+
+function renderLogStats() {
+  const el = $('#logStats'); el.innerHTML = '';
+  const total = data.journal.length;
+  const totalMin = data.journal.reduce((s, j) => s + (j.duration || 0), 0);
+  // by category
+  const byCat = {};
+  data.journal.forEach(j => { const c = j.cat || '其他'; byCat[c] = (byCat[c] || 0) + 1; });
+  // this week
+  const now = new Date();
+  const weekStart = new Date(now); weekStart.setDate(now.getDate() - now.getDay());
+  const thisWeek = data.journal.filter(j => new Date(j.date) >= weekStart).length;
+  // streak (consecutive days)
+  const dates = [...new Set(data.journal.map(j => j.date))].sort().reverse();
+  let streak = 0;
+  const today = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+  const checkDate = dates[0] === today ? new Date(today) : new Date(Date.now() - 86400000);
+  for (const d of dates) {
+    const expected = `${checkDate.getFullYear()}-${String(checkDate.getMonth()+1).padStart(2,'0')}-${String(checkDate.getDate()).padStart(2,'0')}`;
+    if (d === expected) { streak++; checkDate.setDate(checkDate.getDate() - 1); }
+    else break;
+  }
+
+  el.innerHTML = `
+    <div class="stat-mini"><span>📝 总记录数</span><span class="sm-val">${total} 条</span></div>
+    <div class="stat-mini"><span>⏱ 累计学习</span><span class="sm-val">${Math.floor(totalMin/60)}h ${totalMin%60}min</span></div>
+    <div class="stat-mini"><span>📅 本周记录</span><span class="sm-val">${thisWeek} 条</span></div>
+    <div class="stat-mini"><span>🔥 连续记录</span><span class="sm-val">${streak} 天</span></div>
+    <div style="margin-top:10px; font-size:12px; color:var(--muted);">分类分布：</div>
+    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:4px;">
+      ${Object.entries(byCat).map(([k,v]) => `<span style="font-size:11px;padding:3px 8px;border-radius:10px;" class="${CAT_STYLES[k]||'cat-other'}">${CAT_ICONS[k]||''} ${k}: ${v}</span>`).join('')}
+    </div>`;
+}
+
+$('#journalSave').onclick = () => {
+  const title = ($('#logTitle')?.value || '').trim();
+  const text = $('#journalInput').value.trim();
+  if (!title && !text) { toast('至少写个标题或内容吧'); return; }
+  const now = new Date();
+  data.journal.push({
+    date: `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`,
+    cat: $('#logCat').value,
+    title: title || '无标题',
+    mood: $('#moodSelect').value,
+    duration: parseInt($('#logDuration').value) || 0,
+    text: text
+  });
+  $('#journalInput').value = '';
+  if ($('#logTitle')) $('#logTitle').value = '';
+  $('#logDuration').value = '';
+  const filterCat = $('#logFilterCat')?.value || '全部';
+  renderJournal(filterCat);
+  renderLogStats();
+  save(data);
+  toast('✅ 学习记录已保存');
+};
+
+$('#logFilterCat').onchange = function() {
+  renderJournal(this.value);
+};
+$('#logExpandAll').onclick = () => {
+  $$('.log-entry').forEach(el => el.classList.add('expanded'));
+};
+
+// ===== MONTH GOALS =====
+function renderMonthGoals() {
+  const el = $('#monthGoals'); el.innerHTML = '';
+  const goals = [
+    { title: '发布 12 篇小红书笔记', pct: 5, color: 'brand' },
+    { title: '发布 8 条抖音/快手视频', pct: 5, color: 'gold' },
+    { title: '联系 5 家潜在合作店', pct: 0, color: 'green' },
+    { title: '完成第一个付费客户', pct: 0, color: 'brand' },
+    { title: '减重 2 斤', pct: 5, color: 'green' },
+    { title: '英语学习打卡 20 天', pct: 10, color: 'blue' },
+  ];
+  goals.forEach(g => {
+    const div = document.createElement('div'); div.className = 'prog-item';
+    div.innerHTML = `<div class="prog-head"><span>${g.title}</span><span class="pct">${g.pct}%</span></div><div class="prog-bar"><div class="prog-fill fill-${g.color}" style="width:${g.pct}%"></div></div>`;
+    el.appendChild(div);
+  });
+}
+
+// ===== MOTTO ROTATION =====
+const mottos = [
+  { q: '"焦虑的反面是具体。把模糊的担忧拆成今天能做的三件事。"', a: '—— 给转型期的你' },
+  { q: '"你不是从零开始，你是带着运营经验和学习能力转场。"', a: '—— 别忘了你的积累' },
+  { q: '"处女座 INTJ 最大的武器：规划 + 执行。焦虑只是还没排进日程表。"', a: '—— 你的出厂设置' },
+  { q: '"第一个客户是最难的，第二个会容易十倍。"', a: '—— 关于私密项目' },
+  { q: '"每天进步 1%，一年后你是现在的 37 倍。"', a: '—— 复利思维' },
+];
+function rotateMotto() {
+  const i = Math.floor(Math.random() * mottos.length);
+  $('#mottoBox').innerHTML = `<div class="quote">${mottos[i].q}</div><div class="author">${mottos[i].a}</div>`;
+}
+
+// ===== INIT =====
+initApp();
+
+// ===== PWA: Register Service Worker =====
+
+</script>
+
+<script>
+if('serviceWorker'in navigator){
+  const swBlob=new Blob(["const CACHE_NAME = 'sailormoon-v2';\nconst ASSETS = [\n  '/sailor-moon-workbench.html',\n  '/sailormoon-manifest.json',\n  '/sailormoon-icon-192.png',\n  '/sailormoon-icon-512.png',\n];\n\nself.addEventListener('install', e => {\n  e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS)).catch(() => {}));\n  self.skipWaiting();\n});\n\nself.addEventListener('activate', e => {\n  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))));\n  self.clients.claim();\n});\n\nself.addEventListener('fetch', e => {\n  if (e.request.method !== 'GET') return;\n  e.respondWith(\n    caches.match(e.request).then(cached => {\n      const fetched = fetch(e.request).then(res => {\n        if (res && res.status === 200) {\n          const clone = res.clone();\n          caches.open(CACHE_NAME).then(c => c.put(e.request, clone));\n        }\n        return res;\n      }).catch(() => cached);\n      return cached || fetched;\n    })\n  );\n});\n"],{type:'application/javascript'});
+  const swUrl=URL.createObjectURL(swBlob);
+  navigator.serviceWorker.register(swUrl).then(()=>console.log('📱 PWA SW registered')).catch(()=>{});
+}
+</script>
+</body>
+</html>

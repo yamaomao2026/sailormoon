@@ -1,0 +1,23 @@
+{
+  "name": "美少女战士 · 个人成长工作台",
+  "short_name": "美少女工作台",
+  "description": "计划、打卡、学习、收益追踪 — 个人成长助手",
+  "start_url": "/sailormoon/sailor-moon-standalone.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f5f2",
+  "theme_color": "#b8758e",
+  "icons": [
+    {
+      "src": "/sailormoon-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/sailormoon-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "scope": "/sailormoon/"
+}
